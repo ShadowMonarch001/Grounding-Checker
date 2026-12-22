@@ -1,0 +1,8 @@
+{
+  "reference": "Customers can return unused items within 30 days. Refunds are issued to the original payment method. Sale items cannot be returned.",
+  "cases": [
+    {"answer": "You can return unused items within 30 days.", "expected": "Supported"},
+    {"answer": "You have 60 days to return sale items.", "expected": "Not Supported"},
+    {"answer": "You can return unused items within 30 days. We also pay return shipping.", "expected": "Partially Supported"}
+  ]
+}
